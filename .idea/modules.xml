@@ -2,6 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
+      <module fileurl="file://$PROJECT_DIR$/java_estudos.iml" filepath="$PROJECT_DIR$/java_estudos.iml" />
       <module fileurl="file://$PROJECT_DIR$/projeto-login.iml" filepath="$PROJECT_DIR$/projeto-login.iml" />
     </modules>
   </component>
